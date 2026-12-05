@@ -1,0 +1,47 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/malus-domestica>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Malus domestica (Suckow) Borkh." ;
+    dwc:vernacularName "Grafted Orchard Apple" ;
+    dwc:family "Rosaceae" ;
+    dwc:order "Rosales" ;
+    dwc:taxonConceptID <https://id.biodiversity.org.au/taxon/apni/51446415> ;
+    ecopunk:gbifUsageKey "3001244"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "2577"^^xsd:integer ;
+    ecopunk:domesticationStatus "grafted_chimera_cultivar" ;
+    ecopunk:hasRootstock "Malus domestica 'MM106' (Woolly-aphid resistant semi-dwarfing clonal rootstock)" ;
+    ecopunk:hasGraftUnionOrgan <http://purl.obolibrary.org/obo/PO_0009008> ;
+    ecopunk:graftUnionHeightM "0.24"^^xsd:double ;
+    ecopunk:fireResponse "deciduous_orchard_cultivar" ;
+    ecopunk:maxHeightM "4.6"^^xsd:double ;
+    ecopunk:canopyWidthM "4.2"^^xsd:double ;
+    ecopunk:rootDepthM "1.45"^^xsd:double ;
+    ecopunk:leafMassPerAreaGm2 "86.0"^^xsd:double ;
+    ecopunk:leafDryMatterContentMgG "310.0"^^xsd:double ;
+    ecopunk:leafNitrogenMgG "24.8"^^xsd:double ;
+    ecopunk:seedDryMassMg "42.0"^^xsd:double ;
+    prov:wasDerivedFrom <https://doi.org/10.1038/s41597-021-01006-6> , <https://id.biodiversity.org.au/taxon/apni/51446415> .
+
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/malus-domestica> .
+<https://ecopunk.org/entity/taxa/dacelo-novaeguineae> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/malus-domestica> .
+<https://ecopunk.org/entity/taxa/ovis-aries> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/malus-domestica> .
+
+{
+    ?bird ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/malus-domestica> ;
+          ecopunk:landsOnBough ?tree .
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/malus-domestica> .
+} => {
+    ?tree ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/malus-domestica#morph_bough_perch_deflection> ;
+          ecopunk:emitsTopic <https://ecopunk.org/topic/bough_perch_impulse> .
+} .
+
+{
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/malus-domestica> ;
+          ecopunk:plantedOnSlopedTerrain ?cell .
+} => {
+    ?tree ecopunk:enforcesSubterraneanRootBoundaryIK <https://ecopunk.org/entity/taxa/malus-domestica#joint_taproot_tip> .
+} .
