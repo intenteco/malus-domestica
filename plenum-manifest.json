@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/malus-domestica",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/malus-domestica",
   "slug": "malus-domestica",
   "source_repo": "eco-intent",
   "asset_class": "flora",

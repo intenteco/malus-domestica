@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 809344,
-    "path": "\\\\?\\C:\\github\\eco-intent\\malus-domestica\\dist\\malus-domestica.10d",
+    "path": "\\/?/<workspace>/eco-intent/malus-domestica/dist/malus-domestica.10d",
     "sha256": "2ead8f0de63e8df21be571292b703d74dadd40710c8ec6e7b46d905458b232ca"
   },
   "textures": {
